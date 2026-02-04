@@ -1,0 +1,91 @@
+body{
+    background-color: rgb(216,225, 233);
+}
+.navbar1{
+    background-color: black;
+    border: 2px solid black;
+    box-shadow: 10px 10px 10px rgb(84, 82, 82);
+    color: whitesmoke;
+    font-family: arial;
+    padding-left: 90px;
+    width: 1050px;
+    position: relative;
+    left: 30px;
+     top: 100px;
+}
+ul{
+    color: whitesmoke;
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    position: absolute;
+    left: 500px;
+    top: 115px;
+}
+button{
+    position:absolute;
+    left: 1000px;
+    top: 128px;
+    border: 2px solid rgb(67, 150, 183);
+    background-color: rgb(67, 150, 183);
+    border-radius: 30px;
+}
+
+.navbar2{
+    background-color: black;
+    border: 2px solid black;
+    box-shadow: 10px 10px 10px rgb(84, 82, 82);
+    color: whitesmoke;
+    font-family: arial;
+    padding-right: 100px;
+    width: 1040px;
+    position: relative;
+    text-align: end;
+    left: 30px; 
+    top: 200px;
+}
+.one{
+    display: flex;
+    list-style: none;
+    color: whitesmoke;
+    position: absolute;
+    left: 100px;
+    top: 280px;
+}
+.a{
+    position:absolute;
+    left:400px;
+    top: 293px;
+    border: 2px solid rgb(67, 150, 183);
+    background-color: rgb(67, 150, 183);
+    border-radius: 30px;
+}
+
+.navbar3{
+    background-color: black;
+    border: 2px solid black;
+    box-shadow: 10px 10px 10px rgb(84, 82, 82);
+    color: whitesmoke;
+    font-family: arial;
+    padding-left: 100px;
+    width: 1040px;
+    position: relative;
+    left: 30px; top: 300px;
+}
+.two{
+    display: flex;
+    list-style: none;
+    position: absolute;
+    left: 700px;
+    top: 440px;
+    gap: 40px;
+    color: whitesmoke;
+}
+.b{
+    position: absolute;
+    left: 1010px;
+    border: 2px solid rgb(55, 127, 156);
+    background-color: rgb(55, 127, 156);
+    top: 455px;
+    border-radius: 30px;
+}
